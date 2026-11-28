@@ -1,0 +1,46 @@
+# Local dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+target/
+coverage/
+*.tsbuildinfo
+*.log
+.DS_Store
+/package-lock.json
+
+# Local environment files, credentials, and secret configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+*.local
+.npmrc
+.netrc
+.aws/
+.ssh/
+.m2/
+**/.mvn/settings.xml
+**/application-local.*
+**/application-secrets.*
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Personal financial inputs and local exports
+private/
+local-data/
+exports/
+*.xls
+*.xlsx
+*.xlsm
+*.xlsb
+*.ods
+*.ofx
+*.qfx
